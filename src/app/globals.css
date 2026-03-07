@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+::selection {
+  background-color: #bbf7d0; /* green-200 */
+  color: #4fb195; /* emerald-800 */
+}
+
+
+
+.recharts-wrapper *:focus {
+  outline: none !important;
+}
